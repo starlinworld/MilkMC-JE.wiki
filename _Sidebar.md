@@ -9,4 +9,4 @@
 * [参与编辑Wiki并加入我们](https://github.com/Milk-MC/MilkMC-JE/wiki/%E5%8F%82%E4%B8%8E%E7%BC%96%E8%BE%91wiki)
 ## 编辑项目
 * [Minecraft 教科书项目]()
-* [MilkTown 插件项目]()
+* [MilkTown 插件项目](https://github.com/Milk-MC/MilkMC-JE-Plugin)

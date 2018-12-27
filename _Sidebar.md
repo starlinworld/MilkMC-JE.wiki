@@ -1,7 +1,5 @@
 ## 玩家指南
-* HailayCraft 玩家指南(旧)
-* [1.12](https://github.com/Milk-MC/MilkMC-JE/wiki/1.12%E7%8E%A9%E5%AE%B6%E6%8C%87%E5%8D%97)
-* MilkTown 玩家指南(新)
+* [1.12(旧)](https://github.com/Milk-MC/MilkMC-JE/wiki/1.12%E7%8E%A9%E5%AE%B6%E6%8C%87%E5%8D%97)
 * [1.13(等待补充)]()
 ## 技术文档
 * [1.13插件配置](https://github.com/Milk-MC/MilkMC-JE/wiki/1.13-%E6%8F%92%E4%BB%B6%E9%85%8D%E7%BD%AE)
